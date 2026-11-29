@@ -1,0 +1,1 @@
+基于 LSPosed（Xposed API 102）的 QQ 美化模块：不改 QQ APK、不装主题包，在运行期把 QQ 的取色动作翻译成 Material You 色板角色色——动态配色换肤、沉浸式系统栏、统一圆角、QQ 内悬浮控制面板，配套 Compose 设置页（MD3 / Miuix 双风格）与换肤诊断工具。
